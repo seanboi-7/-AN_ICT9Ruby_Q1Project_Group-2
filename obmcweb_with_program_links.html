@@ -1,0 +1,382 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O.B. Montessori Center</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #333;
+            background-color: white;
+        }
+
+        .navbar {
+            background-color: white !important;
+            padding: 12px 25px;
+            border-bottom: 3px solid #1765a8;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        }
+
+        .navbar-brand img {
+            width: 60px;
+            height: 60px;
+            object-fit: contain;
+        }
+
+        .navbar-nav {
+            gap: 15px;
+        }
+
+        .navbar .nav-link {
+            color: #155a96 !important;
+            font-weight: bold;
+            padding: 10px 12px !important;
+            transition: 0.3s;
+        }
+
+        .navbar .nav-link:hover {
+            color: #2798d5 !important;
+        }
+
+        .navbar-toggler {
+            border: 2px solid #155a96;
+        }
+
+        .navbar-toggler:focus {
+            box-shadow: 0 0 5px #1765a8;
+        }
+
+        .navbar .form-control {
+            border: 1px solid #b7d4eb;
+            border-radius: 20px;
+        }
+
+        .navbar .btn {
+            background-color: #155a96;
+            color: white;
+            border: none;
+            border-radius: 20px;
+            padding: 8px 20px;
+        }
+
+        .navbar .btn:hover {
+            background-color: #2788c7;
+            color: white;
+        }
+
+        .welcome {
+            background-color: #eaf4fc;
+            text-align: center;
+            padding: 70px 20px;
+        }
+
+        .welcome h1 {
+            color: #155a96;
+            font-size: 36px;
+        }
+
+        .welcome h2 {
+            color: #2788c7;
+        }
+
+        .welcome p {
+            max-width: 750px;
+            margin: 15px auto;
+            line-height: 1.7;
+        }
+
+        section {
+            padding: 45px 20px;
+            text-align: center;
+        }
+
+        section h2 {
+            color: #155a96;
+            font-size: 28px;
+        }
+
+        section > p {
+            line-height: 1.7;
+        }
+
+        .boxes {
+            display: flex;
+            justify-content: center;
+            align-items: stretch;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 25px;
+        }
+
+        .box {
+            background-color: #f0f7fd;
+            width: 250px;
+            max-width: 100%;
+            padding: 15px;
+            border-radius: 10px;
+            border: 1px solid #d5e8f7;
+            transition: 0.3s;
+        }
+
+        .box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(21, 90, 150, 0.12);
+        }
+
+        .program-link {
+            display: block;
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .program-link .box {
+            height: 100%;
+        }
+
+        .box img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .box h3 {
+            color: #155a96;
+        }
+
+        .box p {
+            line-height: 1.5;
+        }
+
+        .box a {
+            color: #1765a8;
+            font-weight: bold;
+        }
+
+        footer {
+            background-color: #155a96;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        footer h2 {
+            color: white;
+        }
+
+        @media (max-width: 991px) {
+            .navbar-nav {
+                gap: 5px;
+                margin-top: 15px;
+            }
+
+            .navbar .form-control {
+                margin-bottom: 10px;
+            }
+
+            .navbar .d-flex {
+                flex-wrap: wrap;
+                margin-top: 10px;
+            }
+        }
+
+        @media (max-width: 700px) {
+            .welcome {
+                padding: 45px 15px;
+            }
+
+            .welcome h1 {
+                font-size: 28px;
+            }
+
+            .welcome h2 {
+                font-size: 20px;
+            }
+
+            section {
+                padding: 35px 15px;
+            }
+
+            .box {
+                width: 100%;
+                max-width: 400px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light">
+            <div class="container-fluid">
+
+                <a class="navbar-brand" href="#home">
+                    <img src="logo2.jpg" alt="OBMC Logo">
+                </a>
+
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#menu"
+                    aria-controls="menu" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav me-auto">
+                        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#about">Courses Offered</a></li>
+                        <li class="nav-item"><a class="nav-link" href="page3.html">Enroll Now</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#campuses">Contact Us</a></li>
+                        <li class="nav-item"><a class="nav-link" href="page5.html">About the Group Member</a></li>
+                    </ul>
+
+                    <form class="d-flex" role="search">
+                        <input class="form-control me-2"
+                            type="search" placeholder="Search..."
+                            aria-label="Search">
+
+                        <button class="btn" type="submit">
+                            Search
+                        </button>
+                    </form>
+
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="welcome" id="home">
+        <h1>O.B. Montessori Center</h1>
+        <h2>A Diamond Legacy of Learning</h2>
+
+        <p>
+            Welcome to O.B. Montessori Center in the Philippines!
+            We are a school that offers education from Pre-K to Grade 12.
+            We help students learn, grow, become independent, and prepare
+            for the future.
+        </p>
+    </div>
+
+    <section id="about">
+        <h2>About Us</h2>
+
+        <p>
+            O.B. Montessori Center celebrates 60 years of education
+            in the Philippines. Our school follows the Montessori way
+            of learning and helps students become responsible and
+            productive people.
+        </p>
+    </section>
+
+    <section id="programs">
+        <h2>Academic Programs</h2>
+
+        <div class="boxes">
+
+            <a class="program-link" href="https://obmontessori.edu.ph/casa" target="_blank" rel="noopener noreferrer">
+                <div class="box">
+                    <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/8048edd1-98cc-42df-b46b-905a84cd33dc/CASA+PROGRAM+5+-+18+copy.jpg?format=2500w" alt="Casa Program">
+                    <h3>Casa</h3>
+                    <p>Ages 3 to 5</p>
+                </div>
+            </a>
+
+            <a class="program-link" href="https://obmontessori.edu.ph/primary" target="_blank" rel="noopener noreferrer">
+                <div class="box">
+                    <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/657faeff-12bc-4b51-8191-a96f7179912d/PRIMARY+PROGRAM+4+-+RAF07977.JPG?format=2500w" alt="Primary Program">
+                    <h3>Primary Grade School</h3>
+                    <p>Ages 6 to 8</p>
+                </div>
+            </a>
+
+            <a class="program-link" href="https://obmontessori.edu.ph/primary" target="_blank" rel="noopener noreferrer">
+                <div class="box">
+                    <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/308f6785-a4ae-4970-a7ef-8a3236344bff/JAR_2646a.jpg?format=1000w" alt="Intermediate Program">
+                    <h3>Intermediate Grade School</h3>
+                    <p>Ages 9 to 12</p>
+                </div>
+            </a>
+
+            <a class="program-link" href="https://obmontessori.edu.ph/junior-high-school" target="_blank" rel="noopener noreferrer">
+                <div class="box">
+                    <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/4069ea7e-83d6-4367-8825-71aa1ad6b88d/JUNIOR+HIGH+SCHOOL+PROGRAM+-+HERO+IMAGE+-+JAR_3329a.jpg?format=2500w" alt="Junior High School">
+                    <h3>Junior High School</h3>
+                    <p>Ages 13 to 16</p>
+                </div>
+            </a>
+
+            <a class="program-link" href="https://obmontessori.edu.ph/senior-high-school" target="_blank" rel="noopener noreferrer">
+                <div class="box">
+                    <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/94a0554e-f0cc-4c44-a0b2-7cb83b863254/SENIOR+HIGH+SCHOOL++PROGRAM+-+HERO+IMAGE+-+RAF09579.JPG?format=2500w" alt="Senior High School">
+                    <h3>Senior High School</h3>
+                    <p>Ages 17 to 18</p>
+                </div>
+            </a>
+
+        </div>
+    </section>
+
+    <section id="campuses">
+        <h2>Our Campuses</h2>
+
+        <p>Visit one of our five campuses!</p>
+
+        <div class="boxes">
+
+            <div class="box">
+                <h3>OBMC Angeles</h3>
+                <p>Located in Pampanga.</p>
+            </div>
+
+            <div class="box">
+                <h3>OBMC Fairview</h3>
+                <p>Located in Quezon City.</p>
+            </div>
+
+            <div class="box">
+                <h3>OBMC Greenhills</h3>
+                <p>Located in San Juan City.</p>
+            </div>
+
+            <div class="box">
+                <h3>OBMC Las Piñas</h3>
+                <p>Located in Las Piñas City.</p>
+            </div>
+
+            <div class="box">
+                <h3>OBMC Sta. Ana</h3>
+                <p>Located in Manila.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer id="contact">
+        <h2>Contact Us</h2>
+
+        <p>Phone: +63 2 8722 9720 to 26</p>
+        <p>Email: info@obmontessori.edu.ph</p>
+
+        <p>© 2026 O.B. Montessori Center. All Rights Reserved.</p>
+    </footer>
+
+    
+</body>
+</html>
